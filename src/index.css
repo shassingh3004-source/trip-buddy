@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", "Archivo Black", sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-ink: #0c1b33;
+  --color-ink-soft: #2c3e5c;
+  --color-paper: #f7f7f5;
+  --color-paper-raised: #ffffff;
+  --color-line-blue: #0039a6;
+  --color-line-green: #00933c;
+  --color-line-orange: #ff6319;
+  --color-line-red: #ee352e;
+  --color-line-yellow: #fccc0a;
+  --color-line-gray: #8b8f96;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: none;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-data {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.station-dot {
+  border: 3px solid var(--track-color, var(--color-line-blue));
+  background: var(--color-paper-raised);
+}
+
+.station-dot.is-current {
+  background: var(--track-color, var(--color-line-blue));
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--track-color, var(--color-line-blue)) 25%, transparent);
+}
+
+.station-dot.is-completed {
+  background: var(--color-line-green);
+  border-color: var(--color-line-green);
+}
+
+.station-dot.is-skipped {
+  background: var(--color-line-gray);
+  border-color: var(--color-line-gray);
+  opacity: 0.6;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pulse-current {
+    animation: pulse-current 2s ease-in-out infinite;
+  }
+}
+
+@keyframes pulse-current {
+  0%,
+  100% {
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--track-color, var(--color-line-blue)) 25%, transparent);
+  }
+  50% {
+    box-shadow: 0 0 0 8px color-mix(in srgb, var(--track-color, var(--color-line-blue)) 10%, transparent);
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-line-gray);
+  border-radius: 999px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-line-blue);
+  outline-offset: 2px;
+}

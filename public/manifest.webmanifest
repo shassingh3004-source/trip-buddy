@@ -1,0 +1,14 @@
+{
+  "name": "NYC Trip — Portfolio Demo",
+  "short_name": "NYC Trip Demo",
+  "description": "Portfolio prototype of a trip-execution app with fictional data.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f7f5",
+  "theme_color": "#0c1b33",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
