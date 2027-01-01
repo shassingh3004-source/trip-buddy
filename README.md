@@ -1,4 +1,4 @@
-# NYC Trip — Portfolio Prototype
+# Trip Buddy — Portfolio Prototype
 
 A fully working front-end demo of a trip-execution app: itinerary, bookings, expenses, a
 schematic trip map, a simulated Uber-style ride booking flow, digital hotel check-in, and

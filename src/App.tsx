@@ -158,7 +158,7 @@ export default function App() {
   }
 
   const titleMap: Record<View, string> = {
-    dashboard: "New York Trip",
+    dashboard: "Trip Buddy",
     itinerary: "Itinerary",
     bookings: "Bookings",
     expenses: "Expenses",

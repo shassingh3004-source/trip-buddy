@@ -1,6 +1,6 @@
 {
-  "name": "NYC Trip — Portfolio Demo",
-  "short_name": "NYC Trip Demo",
+  "name": "Trip Buddy — Portfolio Demo",
+  "short_name": "Trip Buddy",
   "description": "Portfolio prototype of a trip-execution app with fictional data.",
   "start_url": "./",
   "display": "standalone",

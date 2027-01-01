@@ -62,7 +62,7 @@ export function exportStateToFile(state: TripState) {
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
   a.href = url;
-  a.download = `nyc-trip-prototype-backup-${new Date().toISOString().slice(0, 10)}.json`;
+  a.download = `trip-buddy-backup-${new Date().toISOString().slice(0, 10)}.json`;
   document.body.appendChild(a);
   a.click();
   a.remove();

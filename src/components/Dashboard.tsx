@@ -69,7 +69,7 @@ export default function Dashboard({
     <div className="pb-28 pt-4 px-4">
       <div className="rounded-2xl bg-[var(--color-ink)] p-5 text-white">
         <p className="text-xs uppercase tracking-widest text-white/60">{phase}</p>
-        <h1 className="font-display mt-1 text-2xl font-bold leading-tight">New York Family Trip</h1>
+        <h1 className="font-display mt-1 text-2xl font-bold leading-tight">Trip Buddy</h1>
         <p className="mt-0.5 text-sm text-white/70">December 18–20, 2026 · portfolio demo</p>
         <div className="mt-4 flex items-center gap-4">
           <div>

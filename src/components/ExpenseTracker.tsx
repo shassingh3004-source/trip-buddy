@@ -19,7 +19,7 @@ function exportCsv(expenses: ExpenseEntry[]) {
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
   a.href = url;
-  a.download = "nyc-trip-expenses.csv";
+  a.download = "trip-buddy-expenses.csv";
   document.body.appendChild(a);
   a.click();
   a.remove();
